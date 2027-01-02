@@ -35,7 +35,7 @@
     "@schematics/angular": "~21.0.0",
     "@types/jasmine": "~7.0.0",
     "@types/jasminewd2": "~2.0.13",
-    "@types/node": "~25.0.1",
+    "@types/node": "~26.6.12",
     "codelyzer": "^6.0.2",
     "jasmine-core": "~5.13.0",
     "jasmine-spec-reporter": "~7.0.0",
