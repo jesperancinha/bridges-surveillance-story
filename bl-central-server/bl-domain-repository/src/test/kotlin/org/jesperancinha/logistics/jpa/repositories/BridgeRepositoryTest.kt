@@ -8,7 +8,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.jesperancinha.logistics.jpa.dao.Bridge
 import org.jesperancinha.logistics.jpa.dao.BridgeRepository
-import org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTest
+import org.springframework.boot.data.jpa.test.autoconfigure.DataJpaTest
 
 @DataJpaTest
 class BridgeRepositoryTest(
