@@ -33,7 +33,7 @@
     "@angular/compiler-cli": "~21.0.0",
     "@angular/language-service": "~21.0.0",
     "@schematics/angular": "~21.0.0",
-    "@types/jasmine": "~5.1.4",
+    "@types/jasmine": "~7.0.0",
     "@types/jasminewd2": "~2.0.13",
     "@types/node": "~26.6.12",
     "codelyzer": "^6.0.2",
