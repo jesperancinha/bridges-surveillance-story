@@ -10,7 +10,7 @@
     </modules>
 
     <properties>
-        <scala-maven-plugin.version>4.9.8</scala-maven-plugin.version>
+        <scala-maven-plugin.version>4.10.3</scala-maven-plugin.version>
         <scala.sdk.version>2.13</scala.sdk.version>
         <scala-library.version>2.13.18</scala-library.version>
         <spark.version>4.3.0</spark.version>
@@ -21,7 +21,7 @@
         <play-json.version>2.10.8</play-json.version>
         <maven-assembly-plugin.version>3.8.0</maven-assembly-plugin.version>
         <omni-coveragereporter-maven-plugin.version>0.4.5</omni-coveragereporter-maven-plugin.version>
-        <jacoco-maven-plugin.version>0.8.14</jacoco-maven-plugin.version>
+        <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
         <jackson.version>2.20.1</jackson.version>
     </properties>
 
