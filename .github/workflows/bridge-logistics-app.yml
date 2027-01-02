@@ -2,7 +2,10 @@ name: bridge-logistics-app
 
 on:
   push:
-    branches: [ master ]
+    branches: [ '**' ]
+  pull_request:
+    branches: [ '**' ]
+  workflow_dispatch:
 
 jobs:
   build:
@@ -32,12 +35,15 @@ jobs:
       run: make build-npm && npm i -g jest && make test-node
 
     - name: Install Coverage Packages
+      if: github.ref == 'refs/heads/main' && github.actor != 'dependabot[bot]'
       run: make install-coverage-python
 
     - name: Coverage reports
+      if: github.ref == 'refs/heads/main' && github.actor != 'dependabot[bot]'
       run: make coverage-npm && make coverage-maven && make coverage-python
 
     - name: Coverage Reports Sending
+      if: github.ref == 'refs/heads/main' && github.actor != 'dependabot[bot]'
       run: make report
       env:
         CODACY_PROJECT_TOKEN: ${{ secrets.CODACY_PROJECT_TOKEN }}
