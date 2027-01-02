@@ -4,11 +4,11 @@
 
 cd bl-central-psql
 
-docker-compose down
+docker compose down
 
 cd .. || exit
 
-docker-compose down
+docker compose down
 
 docker stop bl-central-psql_postgres_1
 
